@@ -23,6 +23,8 @@ O script instala sozinho:
   - pastas amarelas Win11
   - painel 60px / ícones 38px (mesma barra, sem os programas pessoais)
   - menu Iniciar
+  - som da barra (Modern Sound)
+  - janelas novas abrem no centro da tela
   - Win+L trava a tela (como no Windows)
   - wallpaper
   - tela de login

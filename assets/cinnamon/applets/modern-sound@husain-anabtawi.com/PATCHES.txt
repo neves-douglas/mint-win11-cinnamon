@@ -1,0 +1,6 @@
+Modern Sound 1.2.0 (Cinnamon Spices, hus201)
+https://cinnamon-spices.linuxmint.com/applets/view/463
+
+Ajuste local deste pacote:
+  ao escolher uma saída/entrada, a lista fecha sozinha e volta
+  para a tela compacta (como o flyout de som do Windows 11).

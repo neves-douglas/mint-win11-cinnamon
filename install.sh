@@ -109,6 +109,8 @@ Isto instala TUDO que o visual precisa:
   • pastas amarelas, lixeira, Explorer
   • painel 60px / ícones 38px
   • menu Iniciar estilo Windows
+  • som da barra (Modern Sound, troca de fone/HDMI)
+  • janelas novas no centro da tela
   • wallpaper
   • tela de login (pode desligar com --no-greeter)
 
@@ -198,7 +200,12 @@ cp -a "$ROOT/assets/wallpaper/windows-11-dark-mode-blue.jpg" \
   "$WALL_DIR/windows-11-dark-mode-blue.jpg"
 WALL_URI="file://$WALL_DIR/windows-11-dark-mode-blue.jpg"
 
-echo "==> 6/7  barra, menu, Nemo e Win+L (travar tela)"
+echo "==> 6/7  barra, menu, som, Nemo e Win+L (travar tela)"
+SOUND_UUID="modern-sound@husain-anabtawi.com"
+mkdir -p "$HOME_DIR/.local/share/cinnamon/applets"
+copy_tree "$ROOT/assets/cinnamon/applets/${SOUND_UUID}/" \
+  "$HOME_DIR/.local/share/cinnamon/applets/${SOUND_UUID}/"
+
 while IFS='|' read -r schema key value; do
   [[ -z "${schema:-}" || "$schema" =~ ^# ]] && continue
   gsettings set "$schema" "$key" "$value"

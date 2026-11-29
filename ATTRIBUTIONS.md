@@ -11,6 +11,7 @@ Este pacote junta o visual montado no Linux Mint Cinnamon (tema Win11 + ícones 
 | Fallback de ícones | [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) | GPL-3.0 |
 | Wallpaper de desktop | wallpaper oficial Windows 11 dark (stock). Substitua se não quiser usar o arquivo da Microsoft. | © Microsoft |
 | Wallpaper do login | recorte/adaptação no mesmo estilo, em `assets/greeter/` | — |
+| Applet de som **Modern Sound** | [hus201 / Cinnamon Spices](https://cinnamon-spices.linuxmint.com/applets/view/463) ([repo](https://github.com/hus201/cinnamon-modern-sound-applet)). Inclui um ajuste local: a lista de saídas fecha sozinha depois de escolher o aparelho. | GPL-3.0 |
 
 Ícone do menu Iniciar: `mintstick-logo-windows` (pacote `mintstick` do Linux Mint), também copiado no repositório para quem não tiver o pacote.
 

@@ -39,12 +39,14 @@ Na primeira vez precisa de **internet**. O script instala sozinho o pacote `deep
 | Pastas amarelas Win11, lixeira, Explorer | overlay em `~/.local/share/icons` |
 | Painel (barra) 60px, ícones 38px, applets iguais | gsettings + config do Cinnamon |
 | Menu Iniciar (ícone Windows 38px) | config do Cinnamon + SVG incluso |
+| Som da barra (saídas HDMI/fone, volume por app) | applet **Modern Sound** (no lugar do volume padrão) |
+| Janelas novas no **centro** da tela | `org.cinnamon.muffin placement-mode center` |
 | **Win+L** trava a tela (e Ctrl+Alt+L) | atalho do Cinnamon |
 | Sidebar do Nemo escura | `~/.config/gtk-3.0/gtk.css` |
 | Wallpaper Win11 dark | `~/Imagens/wallpapper/` |
 | Tela de login | slick-greeter (use `--no-greeter` se não quiser) |
 
-A **barra** (tamanho, posição, menu, relógio, som, rede) vai igual. **Não** copia a lista de programas fixos (Chrome, Steam, Cursor…). A barra deles nasce com Nemo, Firefox, Chrome, Terminal e Configurações — cada um pinna o que usar.
+A **barra** (tamanho, posição, menu, relógio, som moderno, rede) vai igual. **Não** copia a lista de programas fixos (Chrome, Steam, Cursor…). A barra deles nasce com Nemo, Firefox, Chrome, Terminal e Configurações — cada um pinna o que usar.
 
 ```bash
 ./install.sh --douglas-pins   # mesma barra de apps da máquina original
@@ -72,4 +74,4 @@ Arquivos GTK antigos ficam como `*.bak-mint-win11`.
 
 ## Créditos
 
-[ATTRIBUTIONS.md](ATTRIBUTIONS.md) — vinceliuice (GTK), yeyushengfan258 (pastas), Deepin bloom, Papirus. Wallpaper stock da Microsoft; podem trocar a imagem depois.
+[ATTRIBUTIONS.md](ATTRIBUTIONS.md) — vinceliuice (GTK), yeyushengfan258 (pastas), Deepin bloom, Papirus, hus201 (Modern Sound). Wallpaper stock da Microsoft; podem trocar a imagem depois.
