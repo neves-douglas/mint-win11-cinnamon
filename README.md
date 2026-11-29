@@ -4,6 +4,16 @@ Visual **Windows 11** no **Linux Mint Cinnamon**. O instalador coloca **tudo**: 
 
 Feito para quem não manja de Linux — pede a senha uma vez e resolve o resto.
 
+## Como fica
+
+Desktop depois de instalar:
+
+![Desktop Linux Mint com visual Windows 11](github/visual_1.png)
+
+Tela para escolher os programas (instala e já deixa o ícone na barra):
+
+![Janela Escolher programas](github/visual_2.png)
+
 ## Instalar
 
 ### Pelo GitHub (mais fácil)
