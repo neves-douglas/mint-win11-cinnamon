@@ -2,3 +2,5 @@
 *~
 .DS_Store
 icon-theme.cache
+__pycache__/
+*.pyc
