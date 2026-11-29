@@ -28,5 +28,6 @@ O script instala sozinho:
   - Win+L trava a tela (como no Windows)
   - wallpaper
   - tela de login
+  - no final, janela para escolher programas (instala e fixa na barra)
 
 Precisa de internet na primeira vez (baixa o bloom, ~31 MB).

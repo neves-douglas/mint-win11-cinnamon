@@ -7,16 +7,18 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 HOME_DIR="${HOME}"
 DOUGLAS_PINS=0
 INSTALL_GREETER=1
+INSTALL_APPS=1
 
 usage() {
   cat <<'EOF'
-Uso: ./install.sh [--douglas-pins] [--no-greeter]
+Uso: ./install.sh [--douglas-pins] [--no-greeter] [--no-apps]
 
   --douglas-pins  Fixa na barra os mesmos apps da máquina original
                   (Chrome, Steam, Cursor, etc.). Sem esta flag, usa
                   Nemo / Firefox / Chrome / Terminal / Configurações.
 
   --no-greeter    Não mexe na tela de login.
+  --no-apps       Não abre a janela de escolher programas no final.
 EOF
 }
 
@@ -25,6 +27,7 @@ for arg in "$@"; do
     --douglas-pins) DOUGLAS_PINS=1 ;;
     --no-greeter) INSTALL_GREETER=0 ;;
     --greeter) INSTALL_GREETER=1 ;;
+    --no-apps) INSTALL_APPS=0 ;;
     -h|--help) usage; exit 0 ;;
     *) echo "opção desconhecida: $arg" >&2; usage; exit 1 ;;
   esac
@@ -132,6 +135,8 @@ PKGS=(
   fonts-ubuntu
   rsync
   wget
+  python3-gi
+  gir1.2-gtk-3.0
 )
 if [[ "$INSTALL_GREETER" -eq 1 ]]; then
   PKGS+=(bibata-cursor-theme)
@@ -299,6 +304,15 @@ Win+L trava a tela (como no Windows).
 
 EOF
 
-if [[ -t 0 ]]; then
+if [[ "$INSTALL_APPS" -eq 1 ]]; then
+  echo "Abrindo a escolha de programas..."
+  chmod +x "$ROOT/extras/programas/programas.py" "$ROOT/extras/programas/root-helper.sh"
+  python3 "$ROOT/extras/programas/programas.py" || true
+else
+  echo "Janela de programas pulada (--no-apps)."
+  echo "Depois: dois cliques em Programas.desktop"
+fi
+
+if [[ -t 0 && "$INSTALL_APPS" -eq 0 ]]; then
   read -r -p "Aperte Enter para fechar... "
 fi

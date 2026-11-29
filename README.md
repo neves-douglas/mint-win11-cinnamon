@@ -10,7 +10,7 @@ Desktop depois de instalar:
 
 ![Desktop Linux Mint com visual Windows 11](github/visual_1.png)
 
-Tela para escolher os programas (instala e já deixa o ícone na barra):
+Tela para escolher os programas. Marque o que deseja instalar — o sistema baixa, instala e já deixa o ícone na barra:
 
 ![Janela Escolher programas](github/visual_2.png)
 
@@ -25,6 +25,7 @@ Tela para escolher os programas (instala e já deixa o ícone na barra):
 5. Escolha **Executar no terminal**
 6. Digite a senha do computador (não mostra asterisco, é normal)
 7. No final o instalador tenta recarregar o Cinnamon sozinho. Se a tela não mudar: **Alt+F2**, digite `r`, Enter
+8. Abre a janela **Escolher programas**. Marque o que quiser e clique **Instalar e fixar na barra** (pede a senha de novo se precisar baixar algo)
 
 ### Pelo terminal
 
@@ -55,12 +56,14 @@ Na primeira vez precisa de **internet**. O script instala sozinho o pacote `deep
 | Sidebar do Nemo escura | `~/.config/gtk-3.0/gtk.css` |
 | Wallpaper Win11 dark | `~/Imagens/wallpapper/` |
 | Tela de login | slick-greeter (use `--no-greeter` se não quiser) |
+| Programas (Chrome, Steam, OBS, etc.) | janela **Escolher programas** no final (`Programas.desktop`) |
 
-A **barra** (tamanho, posição, menu, relógio, som moderno, rede) vai igual. **Não** copia a lista de programas fixos (Chrome, Steam, Cursor…). A barra deles nasce com Nemo, Firefox, Chrome, Terminal e Configurações — cada um pinna o que usar.
+A **barra** (tamanho, posição, menu, relógio, som moderno, rede) vai igual. No final cada um marca os programas que quer; o instalador baixa, instala e já pinna na barra. Nemo, Terminal e Configurações ficam sempre.
 
 ```bash
 ./install.sh --douglas-pins   # mesma barra de apps da máquina original
 ./install.sh --no-greeter     # não mexe na tela de login
+./install.sh --no-apps        # não abre a janela de programas
 ```
 
 ## Tamanhos

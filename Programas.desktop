@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Escolher programas
+Comment=Selecione os programas que deseja instalar; eles já entram na barra
+Exec=bash -c 'cd "$(dirname "$1")" && python3 extras/programas/programas.py' -- %k
+Terminal=false
+Icon=system-software-install
+Categories=Settings;
+StartupNotify=true
+StartupWMClass=mint-win11-programas
